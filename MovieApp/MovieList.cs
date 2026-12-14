@@ -10,4 +10,21 @@ public class MovieList{
     public void Add(Movie movie){
         movies.Add(movie);
     }
+    public bool MarkWatched(string title){
+        foreach(Movie movie in  movies){
+            if(movie.Title == title){
+                movie.IsWatched = true;
+                return true;
+            }
+
+        }
+        return false;
+    }
+    public List<Movie> GetUnwatched(){
+        return movies.Where(x => !x.IsWatched).ToList();
+
+    }
+    public List<Movie> SortedByRating(){
+        return movies.OrderByDescending(x => x.Rating).ToList();
+    }
 }
