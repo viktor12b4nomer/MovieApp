@@ -1,6 +1,6 @@
 using MovieApp;
 
-Console.WriteLine("===Moite filmi===");
+Console.WriteLine("===Филми за уикенда===");
 
 var list = new MovieList();
 list.Add(New Movie {Title = "Matricata", Year = 1999, Rating = 9});
