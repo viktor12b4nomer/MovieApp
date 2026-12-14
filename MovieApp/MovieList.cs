@@ -12,7 +12,7 @@ public class MovieList{
     }
     public bool MarkWatched(string title){
         foreach(Movie movie in  movies){
-            if(movie.Title == title){
+            if(movie.Title.Equals(title,StringComparison.OrdinalIgnoreCase)){
                 movie.IsWatched = true;
                 return true;
             }
