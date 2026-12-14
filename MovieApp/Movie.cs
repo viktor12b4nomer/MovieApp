@@ -7,4 +7,9 @@ public class Movie
     public int Rating {get;set;}
     public bool IsWatched {get;set;}
 
+    public override string ToString(){
+        string mark = IsWatched ? "x" : " ";
+        return $"[{mark}] {Title} ({Year}), оценка {Rating}";
+    }
+
 }
